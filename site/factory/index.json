@@ -1,5 +1,17 @@
 {
   "about": "Each agent of this type and the path to its agent.json. Every agent adds its own entry when it starts.",
   "site": "productions.agents.sovereignweb.site",
-  "owners": []
+  "owners": [
+    {
+      "owner": "dinis-cruz",
+      "account": "cl-1",
+      "agents": [
+        {
+          "name": "cl-1.productions.padel-plays@dinis",
+          "generation": 2,
+          "agent_json": "dinis-cruz/cl-1/padel-plays/agent.json"
+        }
+      ]
+    }
+  ]
 }

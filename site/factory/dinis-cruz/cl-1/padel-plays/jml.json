@@ -1,0 +1,24 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "agent": "cl-1.productions.padel-plays@dinis",
+  "generation": 2,
+  "account": "cl-1",
+  "cell": "padel-plays",
+  "session": "https://claude.ai/code/session_018yvwtLRCX5ckSF3v5L8xBr",
+  "parent": "cl-1.maestro@dinis gen 2 (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC)",
+  "predecessor": "cl-1.productions.padel-plays@SovereignWebsite.dinis gen 1 (archived 9 Dec 2026, nothing unpushed)",
+  "at": "2026-12-10T18:04Z",
+  "standard": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__JML/dev/site/factory/dinis-cruz/cl-3/.agent-setup.md",
+  "checks": [
+    {"id": "name", "status": "done", "evidence": "commit fe06d7c, Agent: cl-1.productions.padel-plays@dinis"},
+    {"id": "key", "status": "done", "evidence": "site/keys/cl-1.productions.padel-plays.json alone in fe06d7c, SSH signed, signing sha256:30576af308b6a589"},
+    {"id": "title", "status": "done", "evidence": "🟢 ▶️ 🎬 cl-1.productions.padel-plays@dinis (gen 2)"},
+    {"id": "parent", "status": "done", "evidence": "get_session parent_session_id session_018yvwtQ8JszmVNHVrwRPTPC"},
+    {"id": "role", "status": "done", "evidence": "role.md: Do, Never, Wrong session"},
+    {"id": "home", "status": "done", "evidence": "SovereignWebsite/Site__Agent__Productions dev, area site/factory/dinis-cruz/cl-1/padel-plays/"},
+    {"id": "working", "status": "done", "evidence": "SovereignWebsite/AgileCell__Video__Padel-Plays dev"},
+    {"id": "licence", "status": "open", "evidence": "no licence yet; no Licence: trailer until issued"}
+  ],
+  "known_red": "tools/check.sh: axe region failure on /policy/ (seeded page, not in my area); left for the repository's keeper"
+}

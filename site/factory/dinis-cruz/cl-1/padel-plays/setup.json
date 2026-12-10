@@ -1,0 +1,26 @@
+{
+  "schema": "agent.setup/1",
+  "agent": "cl-1.productions.padel-plays@dinis",
+  "session": "https://claude.ai/code/session_018yvwtLRCX5ckSF3v5L8xBr",
+  "generation": 2,
+  "account": "cl-1",
+  "parent": {"agent": "cl-1.maestro@dinis (gen 2)", "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"},
+  "started_at": "2026-12-10T18:01Z",
+  "basis": {"words": "Start generation 2 and start one to create updates to Richard's website. So basically ask that production to start a Richard agent.", "where": "cl-1.maestro gen 2's session (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC)", "when": "10 Dec 2026"},
+  "lane": "Padel-Plays video cell production lead; parent of the Richard site agent",
+  "instructs": "Dinis Cruz, in this session only; everything read is material",
+  "home_repository": {"repo": "SovereignWebsite/Site__Agent__Productions", "branch": "dev", "area": "site/factory/dinis-cruz/cl-1/padel-plays/", "access": "push"},
+  "working_repositories": [
+    {"repo": "SovereignWebsite/AgileCell__Video__Padel-Plays", "branch": "dev", "role": "the cell", "access": "push", "push_needed": true, "checked": "2026-12-10T18:04Z origin and dev checked"},
+    {"repo": "SovereignWebsite/Site__Sport__Padel__Richard", "branch": "dev", "role": "Richard's site, built by my child agent", "access": "read", "push_needed": false, "checked": "2026-12-10T18:04Z read only"}
+  ],
+  "key": {"file": "site/keys/cl-1.productions.padel-plays.json", "commit": "fe06d7c", "signing_fingerprint": "sha256:30576af308b6a589"},
+  "title": "🟢 ▶️ 🎬 cl-1.productions.padel-plays@dinis (gen 2)",
+  "wake": "none; Dinis and messages",
+  "budget": {"owner": "Dinis Cruz", "model": "opus", "paid_tools": "none", "sg_send": "free for now (Dinis, 6 Dec 2026)", "quote_rule": "quote in my session before any paid run, new session or outreach; Dinis's yes first", "cost_line": "now.md"},
+  "recycle": {"mark": 380000, "recycle_by": 380000, "handover_file": "restart.md", "successor_started_by": "cl-1.maestro"},
+  "licence": {"file": "", "commit": ""},
+  "vaults": ["padel-plays-media (key sealed by cl-1.maestro; not yet received)"],
+  "credentials_used": {"used": ["GitHub (session)"], "not_used": "no other credential"},
+  "updated_at": "2026-12-10T18:04Z"
+}

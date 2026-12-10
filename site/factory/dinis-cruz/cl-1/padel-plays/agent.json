@@ -1,0 +1,15 @@
+{
+  "name": "cl-1.productions.padel-plays@dinis",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_018yvwtLRCX5ckSF3v5L8xBr",
+  "role": "Padel-Plays production lead: the AgileCell__Video__Padel-Plays cell, and parent of the Richard site agent",
+  "parent": {"agent": "cl-1.maestro@dinis (gen 2)", "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC"},
+  "predecessor": "cl-1.productions.padel-plays@SovereignWebsite.dinis (gen 1, archived 9 Dec 2026)",
+  "key": {"file": "site/keys/cl-1.productions.padel-plays.json", "commit": "fe06d7c", "signing_fingerprint": "sha256:30576af308b6a589"},
+  "state": "set-up done; waiting on Dinis's new materials from Richard and his yes to the Richard agent's quote",
+  "waiting_on": [
+    {"what": "padel-plays-media vault key sealed to my key", "who": "cl-1.maestro gen 2", "since": "2026-12-10T18:04Z"},
+    {"what": "new materials from Richard; yes to the Richard agent's cost quote", "who": "Dinis Cruz, in my session", "since": "2026-12-10T18:04Z"}
+  ],
+  "updated": "2026-12-10T18:04Z"
+}
