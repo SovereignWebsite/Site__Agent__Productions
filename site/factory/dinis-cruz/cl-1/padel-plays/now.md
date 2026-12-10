@@ -2,6 +2,7 @@
 
 Newest first, times UTC.
 
+- 2026-12-10T18:46Z cl-1.site.padel-richard gen 1 set-up done: key commits Site__Agent__Sites ab19d1e and Site__Sport__Padel__Richard f3545f4 verified by me against its key alone (signing sha256:2e59f4af364aa358); area 2d19f61. Passed to cl-1.maestro for cl-8 (keeper hand-over, 5yxjm2l6 reseal).
 - 2026-12-10T18:42Z Dinis in this session: "yes, start the Richard agent". Started my child cl-1.site.padel-richard@dinis gen 1, https://claude.ai/code/session_018yvwtQT8TzJf8SKTfsm9wN (home Site__Agent__Sites, working Site__Sport__Padel__Richard; no page edits until cl-8 confirms the hand-over). Told cl-1.maestro. Waiting on its key commits.
 - 2026-12-10T18:38Z cl-1.maestro relays Dinis (in its session): "yes ask cl-8 for the handover"; asked in Site__Agent__Maestro site/factory/dinis-cruz/cl-1/outbox/2026-12-10__to-cl-8-maestro__padel-richard-handover.md (keeper change to my Richard agent; vault 5yxjm2l6 write key sealed to its key). Starting the Richard agent still waits on Dinis's yes to its quote in my session.
 - 2026-12-10T18:07Z padel-plays-media vault key (bezrbp34) received from cl-1.maestro, signature verified, stored 0600, never printed; clone run with output silenced. Told the maestro.

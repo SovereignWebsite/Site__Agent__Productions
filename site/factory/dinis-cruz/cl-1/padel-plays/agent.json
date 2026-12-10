@@ -16,24 +16,30 @@
   "state": "Richard agent started; waiting on its key commits and Dinis's materials from Richard",
   "waiting_on": [
     {
-      "what": "key commits of cl-1.site.padel-richard",
-      "who": "cl-1.site.padel-richard gen 1",
-      "since": "2026-12-10T18:42Z"
-    },
-    {
       "what": "new materials from Richard",
       "who": "Dinis Cruz, in my session",
       "since": "2026-12-10T18:04Z"
+    },
+    {
+      "what": "cl-8 confirms keeper hand-over and reseals 5yxjm2l6 to the Richard agent",
+      "who": "cl-8.maestro via cl-1.maestro",
+      "since": "2026-12-10T18:46Z"
     }
   ],
-  "updated": "2026-12-10T18:42Z",
+  "updated": "2026-12-10T18:46Z",
   "children": [
     {
       "agent": "cl-1.site.padel-richard@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_018yvwtQT8TzJf8SKTfsm9wN",
       "started": "2026-12-10T18:42Z",
-      "basis": "Dinis Cruz in my session: \"yes, start the Richard agent\""
+      "basis": "Dinis Cruz in my session: \"yes, start the Richard agent\"",
+      "key_commits": {
+        "Site__Agent__Sites": "ab19d1e",
+        "Site__Sport__Padel__Richard": "f3545f4"
+      },
+      "signing_fingerprint": "sha256:2e59f4af364aa358",
+      "area_commit": "2d19f61"
     }
   ]
 }
