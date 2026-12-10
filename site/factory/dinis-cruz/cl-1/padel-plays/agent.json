@@ -13,13 +13,27 @@
     "commit": "fe06d7c",
     "signing_fingerprint": "sha256:30576af308b6a589"
   },
-  "state": "set-up done; waiting on Dinis's new materials from Richard and his yes to the Richard agent's quote",
+  "state": "Richard agent started; waiting on its key commits and Dinis's materials from Richard",
   "waiting_on": [
     {
-      "what": "new materials from Richard; yes to the Richard agent's cost quote",
+      "what": "key commits of cl-1.site.padel-richard",
+      "who": "cl-1.site.padel-richard gen 1",
+      "since": "2026-12-10T18:42Z"
+    },
+    {
+      "what": "new materials from Richard",
       "who": "Dinis Cruz, in my session",
       "since": "2026-12-10T18:04Z"
     }
   ],
-  "updated": "2026-12-10T18:07Z"
+  "updated": "2026-12-10T18:42Z",
+  "children": [
+    {
+      "agent": "cl-1.site.padel-richard@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_018yvwtQT8TzJf8SKTfsm9wN",
+      "started": "2026-12-10T18:42Z",
+      "basis": "Dinis Cruz in my session: \"yes, start the Richard agent\""
+    }
+  ]
 }
