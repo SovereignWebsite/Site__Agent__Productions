@@ -13,15 +13,15 @@
     "commit": "fe06d7c",
     "signing_fingerprint": "sha256:30576af308b6a589"
   },
-  "state": "Richard agent running (holding site pages until cl-8 settles keeping); Richard video 2 moved to cl-2",
+  "state": "Richard agent keeps Richard's site (account A, on Dinis's word); Richard video 2 with cl-2",
   "waiting_on": [
     {
-      "what": "cl-8 confirms keeper hand-over and reseals 5yxjm2l6 to the Richard agent",
+      "what": "cl-8 seals the Richard media vault write key to cl-1.site.padel-richard",
       "who": "cl-8.maestro via cl-1.maestro",
-      "since": "2026-12-10T18:46Z"
+      "since": "2026-12-13T23:27Z"
     }
   ],
-  "updated": "2026-12-13T19:10Z",
+  "updated": "2026-12-13T23:27Z",
   "children": [
     {
       "agent": "cl-1.site.padel-richard@dinis",
