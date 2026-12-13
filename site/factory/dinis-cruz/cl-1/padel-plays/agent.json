@@ -13,20 +13,15 @@
     "commit": "fe06d7c",
     "signing_fingerprint": "sha256:30576af308b6a589"
   },
-  "state": "Richard agent started; waiting on its key commits and Dinis's materials from Richard",
+  "state": "Richard agent running (holding site pages until cl-8 settles keeping); Richard video 2 moved to cl-2",
   "waiting_on": [
-    {
-      "what": "new materials from Richard",
-      "who": "Dinis Cruz, in my session",
-      "since": "2026-12-10T18:04Z"
-    },
     {
       "what": "cl-8 confirms keeper hand-over and reseals 5yxjm2l6 to the Richard agent",
       "who": "cl-8.maestro via cl-1.maestro",
       "since": "2026-12-10T18:46Z"
     }
   ],
-  "updated": "2026-12-10T18:46Z",
+  "updated": "2026-12-13T19:10Z",
   "children": [
     {
       "agent": "cl-1.site.padel-richard@dinis",
